@@ -6,6 +6,10 @@ This data analytics project explores residential property sales in King County, 
 
 The project combines data exploration, data quality assessment, data transformation, advanced SQL techniques, and interactive dashboard development to support real estate market analysis and business decision-making.
 
+## Interactive Tableau Dashboard
+
+[View Interactive Dashboard on Tableau Public](https://public.tableau.com/app/profile/arabhi.kothamangalath.mana/viz/RealEstateDashboard_17119245910380/Dashboard1)
+
 ## Business Objectives
 
 - Analyze residential property sales performance.
@@ -117,6 +121,8 @@ The dashboard supports:
 - Interactive data filtering
 - Visual comparison of housing market segments
 
+[Explore the Interactive Tableau Dashboard](https://public.tableau.com/app/profile/arabhi.kothamangalath.mana/viz/RealEstateDashboard_17119245910380/Dashboard1)
+
 ## SQL Skills Demonstrated
 
 | SQL Concept | Business Application |
@@ -137,7 +143,7 @@ The dashboard supports:
 | Window Functions | Moving averages and cumulative sales |
 | NULLIF | Division-by-zero prevention |
 
-## Technical Skills
+## Technical Skills Demonstrated
 
 - Data Extraction
 - Data Validation
@@ -183,7 +189,7 @@ This project supports:
 5. Open house_sales_analysis.sql in MySQL Workbench.
 6. Adjust column references to match the imported dataset.
 7. Execute and validate the SQL queries section by section.
-8. Open the packaged Tableau workbook to explore the dashboard.
+8. Open the packaged Tableau workbook or access the published Tableau Public dashboard.
 
 Advanced SQL queries require MySQL 8.0 or later.
 
@@ -197,8 +203,10 @@ Advanced SQL queries require MySQL 8.0 or later.
 
 ## Project Links
 
+- [Interactive Tableau Dashboard](https://public.tableau.com/app/profile/arabhi.kothamangalath.mana/viz/RealEstateDashboard_17119245910380/Dashboard1)
 - [GitHub Repository](https://github.com/Aarabhi-K/real-estate-market-analysis)
-- [Tableau Portfolio](https://public.tableau.com/app/profile/arabhi.kothamangalath.mana)
+- [SQL Analysis](house_sales_analysis.sql)
+- [Dataset](HouseData.csv)
 
 ## Author
 
@@ -206,4 +214,4 @@ Arabhi Kothamangalath Mana
 
 Data Analytics | Business Intelligence | SQL | Tableau
 
-[GitHub Profile](https://github.com/Aarabhi-K)
+[GitHub Profile](https://github.com/Aarabhi-K) | [Tableau Portfolio](https://public.tableau.com/app/profile/arabhi.kothamangalath.mana)
